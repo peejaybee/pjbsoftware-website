@@ -53,3 +53,4 @@ tmp/
 temp/
 *.bak
 *.orig
+.vscode/*
